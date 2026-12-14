@@ -22,15 +22,15 @@ AUTO_ACCESS = os.environ.get('AUTO_ACCESS', 'false').lower() in ('true', 'yes') 
 YT_WARPOUT = os.environ.get('YT_WARPOUT', 'false').lower() in ('true', 'yes')   # 是否开启youtube走warp出站，true开启，false关闭，默认关闭
 FILE_PATH = os.environ.get('FILE_PATH', '.cache')  # 运行时文件存储路径，默认当前目录下的.cache文件夹
 SUB_PATH = os.environ.get('SUB_PATH', 'sub')       # 获取订阅节点的token
-UUID = os.environ.get('UUID', '0a6568ff-ea3c-4271-9020-450560e10d63') # 节点和哪吒v1使用的UUID，默认固定值，建议自行生成一个唯一的UUID
+UUID = os.environ.get('UUID', '3f72b696-e46c-49b3-b542-21a380c8e808') # 节点和哪吒v1使用的UUID，默认固定值，建议自行生成一个唯一的UUID
 NEZHA_SERVER = os.environ.get('NEZHA_SERVER', '') # 哪吒面板域名,v1格式: nezha.xxx.com:8008  v0格式：nezha.xxx.com
 NEZHA_PORT = os.environ.get('NEZHA_PORT', '')     # 哪吒v0的agnet端口，v1请留空
 NEZHA_KEY = os.environ.get('NEZHA_KEY', '')       # 哪吒v1的NZ_CLIENT_SECRET的值，v0请的agent密钥
-ARGO_PORT = int(os.environ.get('ARGO_PORT', '8001')) # 隧道端口,使用固定隧道token时需要在cloudflare里设置和这里一致
+ARGO_PORT = int(os.environ.get('ARGO_PORT', '26639')) # 隧道端口,使用固定隧道token时需要在cloudflare里设置和这里一致
 ARGO_DOMAIN = os.environ.get('ARGO_DOMAIN', '')  # 固定隧道域名，留空将使用临时隧道
 ARGO_AUTH = os.environ.get('ARGO_AUTH', '')      # 固定密钥token或json，留空将使用临时隧道
 S5_PORT = os.environ.get('S5_PORT', '')          # SOCKS5 端口，默认不启用
-HY2_PORT = os.environ.get('HY2_PORT', '')        # Hysteria2 端口，默认不启用
+HY2_PORT = os.environ.get('HY2_PORT', '26639')        # Hysteria2 端口，默认不启用
 TUIC_PORT = os.environ.get('TUIC_PORT', '')      # TUIC 端口，默认不启用
 ANYTLS_PORT = os.environ.get('ANYTLS_PORT', '')  # AnyTLS 端口，默认不启用
 REALITY_PORT = os.environ.get('REALITY_PORT', '') # Reality 端口，默认不启用
@@ -41,7 +41,7 @@ NAME = os.environ.get('NAME', '')               # 节点名称前缀
 CHAT_ID = os.environ.get('CHAT_ID', '')         # Telegram机器人ID，例如1001234567890，关闭了log建议填写推送
 BOT_TOKEN = os.environ.get('BOT_TOKEN', '')     # Telegram机器人Token，例如123456:ABC-DEF1234ghIkl-zyx57W2v1u123ew11
 DISABLE_ARGO = os.environ.get('DISABLE_ARGO', 'false').lower() in ('true', 'yes') # 是否禁用Argo隧道，true/yes禁用，false/no启用，默认启用
-SHOW_LOG = os.environ.get('SHOW_LOG', 'true').lower() not in ('false', 'disable', 'no')  # 是否显示日志输出，true/yes显示，false/disable/no屏蔽，默认显示
+SHOW_LOG = os.environ.get('SHOW_LOG', 'no').lower() not in ('false', 'disable', 'no')  # 是否显示日志输出，true/yes显示，false/disable/no屏蔽，默认显示
 # ==============================================================
 
 # 控制日志输出
